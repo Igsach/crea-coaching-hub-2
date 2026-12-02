@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latest News, Exam Alerts & Strategy Articles | Crea Coaching Hub</title>
+  <meta name="description" content="Stay informed with Crea Coaching Hub batch announcements, scholarship test dates, exam notifications, and preparation strategies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Latest News &amp; Updates</span></div>
+        <h1>Latest News, Exam Alerts &amp; Articles</h1>
+        <p>Timely admission notices, scholarship test schedules, and actionable exam strategy guides written by our senior faculty.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs">
+            <button type="button" class="filter-tab active" data-news-cat="All">All Updates</button>
+            <button type="button" class="filter-tab" data-news-cat="Batch Announcements">Batch Announcements</button>
+            <button type="button" class="filter-tab" data-news-cat="Preparation Strategy">Preparation Strategy</button>
+            <button type="button" class="filter-tab" data-news-cat="Exam Alerts">Exam Alerts</button>
+          </div>
+        </div>
+        <div class="grid-3" id="news-grid"></div>
+      </div>
+    </section>
+
+    <!-- Article Reader Modal -->
+    <div class="modal" id="article-modal" aria-hidden="true" role="dialog" aria-labelledby="article-modal-title">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog" style="max-width:680px;">
+        <div class="modal-header">
+          <div>
+            <span class="eyebrow" id="article-modal-cat" style="margin-bottom:8px;">Article</span>
+            <h3 id="article-modal-title" style="font-size:1.35rem;"></h3>
+          </div>
+          <button type="button" class="modal-close" data-close-modal aria-label="Close article">&times;</button>
+        </div>
+        <p id="article-modal-body" style="color:var(--text);line-height:1.8;font-size:1rem;margin-bottom:24px;"></p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border);">
+          <a href="admissions.html" class="btn btn-primary btn-sm">Enquire for Admissions</a>
+          <button type="button" class="btn btn-outline btn-sm" data-close-modal>Close Article</button>
+        </div>
+      </div>
+    </div>
+    
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

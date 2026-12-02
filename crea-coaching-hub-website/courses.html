@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses & Programs | Crea Coaching Hub</title>
+  <meta name="description" content="Explore all 7 flagship competitive exam courses at Crea Coaching Hub: MHT-CET, JEE Main & Advanced, NEET, UPSC, MPSC, Banking, and SSC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Courses</span></div>
+        <h1>Competitive Exam Courses</h1>
+        <p>Filter by examination category or search for your target program to inspect complete syllabus, batch timings, and faculty.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Course Categories">
+            <button type="button" class="filter-tab active" data-course-cat="All">All Programs (7)</button>
+            <button type="button" class="filter-tab" data-course-cat="Engineering & Medical">Engineering &amp; Medical</button>
+            <button type="button" class="filter-tab" data-course-cat="Civil Services">Civil Services</button>
+            <button type="button" class="filter-tab" data-course-cat="Banking & Govt">Banking &amp; Govt</button>
+          </div>
+          <div class="search-input-wrap">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="search" id="course-search-input" placeholder="Search MHT-CET, JEE, UPSC, Banking..." aria-label="Search courses">
+          </div>
+        </div>
+
+        <div class="grid-3" id="all-courses-grid"></div>
+      </div>
+    </section>
+    
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
