@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions | Crea Coaching Hub</title>
+  <meta name="description" content="Find answers to common questions about Crea Coaching Hub admissions, demo classes, scholarships, faculty, and batch modes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>FAQ</span></div>
+        <h1>Frequently Asked Questions</h1>
+        <p>Everything students and parents need to know about our courses, scholarship test, study material, and admission process.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:960px;">
+        <div class="filter-bar">
+          <div class="filter-tabs">
+            <button type="button" class="filter-tab active" data-faq-cat="All">All Questions</button>
+            <button type="button" class="filter-tab" data-faq-cat="Admissions">Admissions</button>
+            <button type="button" class="filter-tab" data-faq-cat="Courses & Batches">Courses &amp; Batches</button>
+            <button type="button" class="filter-tab" data-faq-cat="Faculty & Material">Faculty &amp; Material</button>
+            <button type="button" class="filter-tab" data-faq-cat="Fees & Scholarships">Fees &amp; Scholarships</button>
+          </div>
+          <div class="search-input-wrap">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="search" id="faq-search-input" placeholder="Search questions..." aria-label="Search FAQs">
+          </div>
+        </div>
+
+        <div class="accordion" id="faq-page-accordion"></div>
+
+        <div class="card" style="margin-top:40px;padding:30px;text-align:center;background:var(--bg-light);">
+          <h3 style="margin-bottom:8px;">Still have a question?</h3>
+          <p style="color:var(--text-muted);margin-bottom:18px;">Speak directly with our academic counsellors or book a free demo session.</p>
+          <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary btn-sm">Contact Counselling Desk</a>
+            <button type="button" class="btn btn-outline btn-sm" data-open-demo>Book Free Demo Class</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
